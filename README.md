@@ -558,12 +558,13 @@ The project generates two main visualizations.
 ## 1. Top 10 Candidate Ranking
 
 ```text
-FUTURE_ML_03/visualizations/candidate_ranking.png```
+visualizations/candidate_ranking.png```
 
 This chart displays the top 10 candidates according to their final Resume-to-Role Fit Score.
 
 ```markdown
-![Candidate Ranking](FUTURE_ML_03/visualizations/candidate_ranking.png)
+![Candidate Ranking](candidate_ranking.png)
+FUTURE_ML_03/visualizations/candidate_ranking.png
 ```
 
 ---
@@ -571,12 +572,13 @@ This chart displays the top 10 candidates according to their final Resume-to-Rol
 ## 2. Required Skill Coverage
 
 ```text
-FUTURE_ML_03/visualizations/skill_match.png```
+visualizations/skill_match.png```
 
 This visualization shows how frequently each required Data Analyst skill appears across the resumes.
 
 ```markdown
-![Skill Coverage](FUTURE_ML_03/visualizations/skill_match.png)
+![Skill Coverage](skill_match.png)
+FUTURE_ML_03/visualizations/skill_match.png
 ```
 
 ---
