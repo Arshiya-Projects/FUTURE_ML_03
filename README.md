@@ -1,6 +1,6 @@
 # 📄 Resume / Candidate Screening System using NLP & Machine Learning
 
-## Future Interns — Machine Learning Task 3 (2026)
+## Machine Learning Task 3 (2026)
 
 > An NLP-based Resume / Candidate Screening System that analyzes resumes against a Data Analyst job description, extracts relevant skills, calculates resume-to-job similarity, generates a role-fit score, ranks candidates, and identifies skill gaps.
 
