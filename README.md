@@ -558,8 +558,7 @@ The project generates two main visualizations.
 ## 1. Top 10 Candidate Ranking
 
 ```text
-visualizations/candidate_ranking.png
-```
+FUTURE_ML_03/visualizations/candidate_ranking.png```
 
 This chart displays the top 10 candidates according to their final Resume-to-Role Fit Score.
 
@@ -572,8 +571,7 @@ This chart displays the top 10 candidates according to their final Resume-to-Rol
 ## 2. Required Skill Coverage
 
 ```text
-visualizations/skill_match.png
-```
+FUTURE_ML_03/visualizations/skill_match.png```
 
 This visualization shows how frequently each required Data Analyst skill appears across the resumes.
 
@@ -1025,15 +1023,6 @@ The project uses resume text only for educational machine-learning experimentati
 
 ---
 
-# 📌 Future Interns Task Information
-
-**Program:** Future Interns
-
-**Track:** Machine Learning
-
-**Task:** Task 3 — Resume / Candidate Screening System
-
-**Year:** 2026
 
 ### Task Focus
 
